@@ -17,6 +17,7 @@ Dependencies Used:
 | [mustache](https://github.com/janl/mustache.js)  | MIT  |
 | [nedb](https://github.com/louischatriot/nedb)  | MIT  |
 | [opml-to-json](https://github.com/azu/opml-to-json)  | MIT  |
+| [tor-request](https://www.npmjs.com/package/tor-request)  | MIT  |
 | [ytdl-core](https://github.com/fent/node-ytdl-core)  | MIT  |
 | [electron-forge](https://github.com/electron-userland/electron-forge)  | MIT  |
 | [electron-forge-maker-appimage](https://www.npmjs.com/package/electron-forge-maker-appimage)  | MIT  |
