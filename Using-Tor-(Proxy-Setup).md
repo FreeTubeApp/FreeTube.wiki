@@ -8,7 +8,7 @@ Go to the Tor Project's [download](https://www.torproject.org/download/download.
 
 ### Mac
 
-Run the following command to install Tor.
+Run the following command to install Tor. (Requires Homebrew)
 
 `brew install tor`
 
