@@ -2,7 +2,7 @@ Those in the FreeTube community are invited to come and join our Matrix server. 
 
 [Riot](https://about.riot.im/) is the most popular and well known chat client that uses the Matrix protocol, but there are [several other](https://matrix.org/docs/projects/try-matrix-now.html) clients that are available. Riot is also available on [F-Droid](https://f-droid.org/en/packages/im.vector.alpha/).
 
-Click here to go to our chat room or you can find us at #freetube:matrix.org
+[Click here](https://riot.im/app/#/room/#freetube:matrix.org) to go to our chat room or you can find us at #freetube:matrix.org
 
 ## Notes
 
