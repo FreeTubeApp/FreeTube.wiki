@@ -1,5 +1,5 @@
 ### What makes FreeTube "private"?
-FreeTube is private in the sense that it doesn't track your viewing habits and make a profile based on your interests.  FreeTube does not learn based on your subscriptions or searches.  FreeTube stores your subscriptions (as well as other information such as history and favorites) locally to prevent it from being sent anywhere for analytics.  FreeTube also does not require an account or signup to use.
+FreeTube is private in the sense that it doesn't track your viewing habits or make a profile based on your interests.  FreeTube does not learn based on your subscriptions or searches.  FreeTube stores your subscriptions (as well as other information such as history and favorites) locally to prevent it from being sent anywhere for analytics.  FreeTube also does not require an account or signup to use.
 
 YouTube tracks your views through their player.  By avoiding their player, you can watch YouTube without YouTube tracking that you've watched a video.
 
