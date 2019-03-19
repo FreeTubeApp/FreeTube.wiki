@@ -2,6 +2,8 @@ Owner / Lead Developer: [PrestonN](https://github.com/PrestonN)
 
 Icon Design: [jbeguna04](https://github.com/jbeguna04)
 
+Invidious API: [omarroth](https://github.com/omarroth)
+
 [Other Contributors](https://github.com/FreeTubeApp/FreeTube/graphs/contributors)
 
 Dependencies Used:
@@ -17,7 +19,6 @@ Dependencies Used:
 | [mustache](https://github.com/janl/mustache.js)  | MIT  |
 | [nedb](https://github.com/louischatriot/nedb)  | MIT  |
 | [opml-to-json](https://github.com/azu/opml-to-json)  | MIT  |
-| [tor-request](https://www.npmjs.com/package/tor-request)  | MIT  |
 | [ytdl-core](https://github.com/fent/node-ytdl-core)  | MIT  |
 | [electron-forge](https://github.com/electron-userland/electron-forge)  | MIT  |
 | [electron-forge-maker-appimage](https://www.npmjs.com/package/electron-forge-maker-appimage)  | MIT  |
