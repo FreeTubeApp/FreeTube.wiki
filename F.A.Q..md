@@ -6,7 +6,7 @@ YouTube tracks your views through their player.  By avoiding their player, you c
 Because you must connect to YouTube to stream the video, your IP is sent to their servers.  It is recommended that you use some sort of VPN (or you can use the built in proxy settings) in order to avoid having your IP sent to YouTube servers.
 
 ### Can I import my YouTube subscriptions over to FreeTube?
-Yes!  You can head over to YouTube's [subscription manager](https://youtube.com/subscription_manager) to export your subscriptions from your account.  Scroll to the bottom of the page for the "Export to OPML" button.  You will be prompted to download a file.  You can then use this file with FreeTube to import your subscriptions.
+Yes!  You can head over to the [importing your YouTube subscriptions](https://github.com/FreeTubeApp/FreeTube/wiki/Importing-Your-YouTube-Subscriptions) page to learn more.
 
 ### I hate Electron.  Why can't you use literally anything else?
 I understand the frustration that some of you have.  Electron has become overused and over relied on for a lot of projects.  This results in many projects being very resource heavy even for simple tasks.  I personally agree that more projects should put the effort into more native solutions.  I'll try to give my reasoning as to why I use Electron versus something else.
