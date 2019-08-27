@@ -1,4 +1,4 @@
-# Setting up Your Environment
+## Setting up Your Environment
 
 These instructions will help you set up a development environment so that you may submit a pull request or so that you can build FreeTube from source.  You will need the `git` and `npm` packages installed on your system in order to follow these instructions.
 
