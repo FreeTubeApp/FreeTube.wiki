@@ -6,7 +6,6 @@ Those in the FreeTube community are invited to come and join our Matrix server. 
 
 ## Notes
 
-* End-to-end encryption is enabled.  You will not be able to see chat history before signing in.
 * Please help others out if you're able to. Unfortunately I do not have time to always answer someone's question(s).
 * Please don't beg to become a moderator.  That's a good way a ruining your chances of me picking you.
 * If you become a moderator and complaints rise about abuse of moderation, I will revoke your moderator status.
