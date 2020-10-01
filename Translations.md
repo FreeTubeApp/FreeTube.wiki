@@ -1,10 +1,17 @@
-While FreeTube does not yet support multiple languages, those that would like to are welcome to get started on translating FreeTube for when language support is ready.  These instructions should help out with getting started.
+FreeTube uses the Weblate project in order to crowdsource all it's translations.
 
-### Make Your File
-Create a copy of the `en-US.json` file found in the `locales` folder.  Rename it according to the proper [locales](https://electronjs.org/docs/api/locales) abbreviation of the language you are translating to.
+<a href="https://hosted.weblate.org/engage/free-tube/">
+<img src="https://hosted.weblate.org/widgets/free-tube/-/translations/287x66-grey.png" alt="Translation status" />
+</a>
 
-### Start Translating!
-The structure for translated words will be `"variable": "translation"` where `variable` will always be an English word or phrase and `translation` will be the translated word or phrase.  Do this for every line until finished.
+### How to translate with Weblate
+Go over to the Weblate page of FreeTube (just click the information box above) and go to "View project languages".
+There you can see all languages that are already being translated. You can simply click on any language that does not have 100% and start translating.
 
-### Make a Pull Request
-When you believe you are done, create a pull request and I will add the translation to FreeTube.
+If the language you want to translate is not available, you can add a new language by logging in and and inside the languages view, hit Tools->Start new translation.
+
+### How to start a new language without Weblate (not recommended)
+Create a copy of the `en-US.json` file found in the `static/locales/` folder.  Rename it according to the proper [locales](https://electronjs.org/docs/api/locales) abbreviation of the language you are translating to. Then start translating and submit the file via pull request.
+
+### Correcting an existing false translation
+If you want to correct an already translated phrase, you can do that directly via Weblate.
