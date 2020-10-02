@@ -62,4 +62,4 @@ These dependencies are from developers and organizations not affiliated with the
 | [yt-xml2vtt](https://github.com/Aasim-A/yt-xml2vtt)  | MIT |
 | [ytdl-core](https://github.com/fent/node-ytdl-core)  | MIT  |
 | [ytpl](https://github.com/TimeForANinja/node-ytpl)  | MIT  |
-| [node-yts](https://github.com/TimeForANinja/node-yts)  | MIT  |
+| [node-ytsr](https://github.com/TimeForANinja/node-ytsr)  | MIT  |
