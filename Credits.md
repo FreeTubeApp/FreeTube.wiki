@@ -1,4 +1,5 @@
-**Here you can find all references and links to the development team, code dependencies and other contributors.**
+## Here you can find all references and links to the development team, code dependencies and other contributors.
+### People
 
 Owner / Lead Developer: [PrestonN](https://github.com/PrestonN)
 
@@ -10,7 +11,7 @@ Invidious API: [omarroth](https://github.com/omarroth)
 
 [Other Contributors](https://github.com/FreeTubeApp/FreeTube/graphs/contributors)
 
-Dependencies Used:
+### Dependencies
 
 **Self Maintained Dependencies:**
 
