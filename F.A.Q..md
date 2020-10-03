@@ -8,7 +8,7 @@ Because you must connect to YouTube to stream the video, your IP is sent to thei
 ### Can I import my YouTube subscriptions over to FreeTube?
 Yes!  You can head over to the [importing your YouTube subscriptions](https://github.com/FreeTubeApp/FreeTube/wiki/Importing-Your-YouTube-Subscriptions) page to learn more.
 
-### FreeTube doesn't load videos and/or can't find any videos (subscriptions or search) with the local API. Why?
+### FreeTube doesn't load videos and/or can't find any videos (subscriptions or search) with the local API. It only displays Error 429. Why?
 The most likely reason is that you are getting rate limited by YouTube. This happens when you use the program extensively and make a lot of request to YouTube in a short period of time. For example reloading hundreds of subscriptions or reloading a video very often. If you have a lot of subscriptions, you should switch to the usage of the RSS feed in the settings. When you are rate-limited you have to sit it out (at absolute worst it should take 24h) or use a VPN (easiest solution) / different network.
 
 ### I hate Electron.  Why can't you use literally anything else?
