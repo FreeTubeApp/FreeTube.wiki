@@ -14,58 +14,17 @@ Install Dependencies:
 npm install
 ```
 
-Install Dev Dependencies:
-
-```
-npm install --only=dev
-```
-
 Run the application:
 
 ```
-npm start
+npm run dev
 ```
 
 ## Make / Package application:
 
-Creating packages follow this structure:
-
 ```
-npm run make:$OS:$ARCH:$TARGET
+npm run build
 ```
+Running this command will create a handful of binaries for your current OS.  These will be located in the `build/` folder of the root project once created.
 
-$OS: Operating system: `linux`, `win`, `mac`.
-
-$ARCH: Architecture: `x64`, `arm`(Linux only).
-
-$TARGET: Package target type: `zip` (All), `exe` (Windows), `dmg` (Mac), `tar` (Linux), `deb` (Debian / Ubuntu), `rpm` (Fedora)
-
-Omitting $TARGET from the command will create all available packages available for that operating system and architecture.
-
-If you are on a Linux machine and have the `wine`, `deb`, and `rpm` packages installed, you can make all packages with one command:
-
-```
-npm run make:all
-```
-### Examples
-
-Windows .exe (Requires Wine on Linux):
-
-```
-npm run make:win:x64:exe
-```
-Mac .zip:
-
-```
-npm run make:mac:zip
-```
-
-Linux .deb(Requires `deb` if running on a non Debian / Ubuntu based system ):
-
-```
-npm run make:linux:x64:deb
-```
-
-The packaged files will be placed in the `dist` folder in the root directory of the project.
-
-A list of all available commands are located in the `package.json` file of the project.  Refer to [package.json](https://github.com/FreeTubeApp/FreeTube/blob/development/package.json) for further instructions.
+If you run this command on Linux, you might notice that it will fail sometime during it's run.  This is because by default it will attempt to build a wide variety of build and most Linux systems won't have the necessary packages to create binaries for some of the selected builds.  You will need to edit [this line](https://github.com/FreeTubeApp/FreeTube/blob/development/_scripts/build.js#L23) and [this line](https://github.com/FreeTubeApp/FreeTube/blob/development/_scripts/build.js#L58) to remove the builds that are causing problems so that the other builds can be completed.
