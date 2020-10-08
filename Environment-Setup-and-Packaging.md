@@ -2,11 +2,12 @@
 
 These instructions will help you set up a development environment so that you may submit a pull request or so that you can build FreeTube from source.  You will need the `git` and `npm` packages installed on your system in order to follow these instructions.
 
-Clone down the repository:
+For building FreeTube from source only, clone down the repository:
 
 ```
 git clone https://github.com/FreeTubeApp/FreeTube.git
 ```
+If you want to contribute code, you first have to fork the project and then clown your forked repository.
 
 Install Dependencies:
 
