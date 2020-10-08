@@ -64,3 +64,21 @@ These dependencies are from developers and organizations not affiliated with the
 | [ytdl-core](https://github.com/fent/node-ytdl-core)  | MIT  |
 | [ytpl](https://github.com/TimeForANinja/node-ytpl)  | MIT  |
 | [node-ytsr](https://github.com/TimeForANinja/node-ytsr)  | MIT  |
+
+### Local API
+
+The local API is comprised of the following projects
+
+| Name  | License | Functionality
+| ------------- | ------------- | ------------- |
+| [youtube-chat](https://github.com/LinaTsukusu/youtube-chat)  | MIT | Live Chat  |
+| [youtube-suggest](https://github.com/goto-bus-stop/youtube-suggest)  | Apache-2.0 | Search Suggestions  |
+| [yt-xml2vtt](https://github.com/Aasim-A/yt-xml2vtt)  | MIT | CC Conversion  |
+| [ytdl-core](https://github.com/fent/node-ytdl-core)  | MIT  | Obtain Video Information  |
+| [ytpl](https://github.com/TimeForANinja/node-ytpl)  | MIT  | Playlists  |
+| [node-ytsr](https://github.com/TimeForANinja/node-ytsr)  | MIT  | Search Functionality  |
+| [videojs-vtt-thumbnails-freetube](https://github.com/GilgusMaximus/videojs-vtt-thumbnails-freetube)  | MIT  | Handle Video Thumbnails / Storyboards  |
+| [yt-channel-info](https://github.com/FreeTubeApp/yt-channel-info)  | ISC  | Channel Info / Search  |
+| [yt-comment-scraper](https://github.com/GilgusMaximus/yt-comment-scraper)  | GPL-3.0  | Comment Info / Sort  |
+| [yt-dash-manifest-generator](https://github.com/GilgusMaximus/yt-dash-manifest-generator)  | GPL-3.0  | Generate DASH Files  |
+| [yt-trending-scraper](https://github.com/GilgusMaximus/yt-trending-scraper)  | GPL-3.0  | Get Trending Information  |
