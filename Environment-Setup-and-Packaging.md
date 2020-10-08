@@ -7,7 +7,7 @@ For building FreeTube from source only, clone down the repository:
 ```
 git clone https://github.com/FreeTubeApp/FreeTube.git
 ```
-If you want to contribute code, you first have to fork the project and then clown your forked repository.
+If you want to contribute code, you first have to fork the project and then clone your forked repository.
 
 Install Dependencies:
 
