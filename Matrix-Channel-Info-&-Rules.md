@@ -1,8 +1,8 @@
-Those in the FreeTube community are invited to come and join our Matrix server.  [Matrix](https://matrix.org/blog/home/) is an open source protocol meant for secure and decentralized communication.  Matrix is similar in function to an IRC chat room but includes features like end-to-end encryption.  Email and phone numbers are optional during registration as well.
+Those in the FreeTube community are invited to come and join our Matrix channel.  [Matrix](https://matrix.org/blog/home/) is an open source protocol meant for secure and decentralized communication.  Matrix is similar in function to an IRC chat room but includes features like end-to-end encryption.  Email and phone numbers are optional during registration as well.
 
-[Riot](https://about.riot.im/) is the most popular and well known chat client that uses the Matrix protocol, but there are [several other](https://matrix.org/docs/projects/try-matrix-now.html) clients that are available. Riot is also available on [F-Droid](https://f-droid.org/en/packages/im.vector.alpha/).
+[Element](https://element.io/) is the most popular and well known chat client that uses the Matrix protocol, but there are [several other](https://matrix.org/docs/projects/try-matrix-now.html) clients that are available. Element is also available on [F-Droid](https://f-droid.org/packages/im.vector.alpha/).
 
-[Click here](https://riot.im/app/#/room/#freetube:matrix.org) to go to our chat room or you can find us at #freetube:matrix.org
+[Click here](https://matrix.to/#/+freetube:matrix.org) to go to our chat room or you can find us at #freetube:matrix.org
 
 ## Notes
 
