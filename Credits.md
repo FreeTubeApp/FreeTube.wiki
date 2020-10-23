@@ -57,6 +57,7 @@ These dependencies are from developers and organizations not affiliated with the
 | [vue-observe-visibility](https://github.com/Akryum/vue-observe-visibility)  | MIT |
 | [vue-router](https://github.com/vuejs/vue-router)  | MIT |
 | [vuex](https://github.com/vuejs/vuex)  | MIT |
+| [world_countries](https://github.com/stefangabos/world_countries)  | LGPL-3.0 |
 | [xml2json](https://github.com/buglabs/node-xml2json)  | MIT |
 | [youtube-chat](https://github.com/LinaTsukusu/youtube-chat)  | MIT |
 | [youtube-suggest](https://github.com/goto-bus-stop/youtube-suggest)  | Apache-2.0 |
