@@ -2,16 +2,37 @@ FreeTube has the ability to import your subscriptions from a variety of services
 
 ## From YouTube
 
-While logged into your YouTube account, head over to the [subscription manager](https://youtube.com/subscription_manager). Scroll to the bottom of the page for the "Export to OPML" button. You will be prompted to download a file. You can then use this file with FreeTube to import your subscriptions.
+**NOTE:  These instructions will not work on the current v0.9.2 release! YouTube has recently updated their exports which requires a new FreeTube release before it will support this new format. The nightly builds already have this functionality and will need to be downloaded instead of the live release in order for you to currently import your subscriptions. Check the information over on the main [README](https://github.com/FreeTubeApp/FreeTube#automated-builds-nightly--weekly) on how to download a nightly build.**
+
+1. Login to your YouTube account
+2. Click on your profile picture in the top right corner of the web page
+3. Click on "Your data in YouTube" in the displayed drop down
+4. Click on "More" in the "Your YouTube dashboard" card
+5. Click on "Download YouTube data"
+6. Under "Create a New Export", make sure "YouTube and YouTube Music" is selected
+7. Click on "All YouTube data included" and deselect everything except for "Subscriptions"
+8. Click "Next step"
+9. Select your preferred method of deliver (Email, Dropbox, etc.) and click on "Create Export" (Instructions from here on out will assume that you selected email)
+10. Check your email and download the .zip file that is provided.
+11. Extract the .zip file
+12. The file you want will be in `Takeout/YouTube and YouTube Music/subscriptions/subscriptions.json`
+
+Once you have this file, you can import this file into FreeTube by going to `Settings->Data Settings->Import Subscriptions->Import YouTube (.json)`
 
 ## From Invidious
 
-While logged into your Invidious account, go to the settings page.  Scroll down to the bottom of the page and look for the "Import/Export Data" link.  On the new page, look at the bottom for "Import Subscriptions as OPML (for NewPipe and FreeTube)".  You can use this downloaded file with FreeTube to import your subscriptions.
+While logged into your Invidious account, go to the settings page.  Scroll down to the bottom of the page and look for the "Import/Export Data" link.  On the new page, look at the bottom for "Import Subscriptions as OPML (for NewPipe and FreeTube)".
+
+Once you have this file, you can import this file into FreeTube by going to `Settings->Data Settings->Import Subscriptions->Import YouTube (.opml)`
 
 ## From NewPipe
 
-While on the Feed page, click on the Import/export button towards the top.  You should see a dropdown.  At the bottom of the dropdown, click on "Export to File".  Transfer this file to your computer with FreeTube installed.  You can then use this file with FreeTube to import your subscriptions.
+Go to your subscriptions page (Not your settings page!).  On this page, click on the `Subscriptions` title to open up a drop down.  In this drop down,click on the "Export to File" button.  Transfer this file to your PC running FreeTube.
+
+Once you have this file, you can import this file into FreeTube by going to `Settings->Data Settings->Import Subscriptions->Import NewPipe (.json)`
 
 ## From other FreeTube instances
 
-Go to the settings page of the FreeTube app. Under "Subscription Settings", set your subscriptions export type to "FreeTube" and click on "Export Susbcriptions".  You can then transfer this file to another computer with FreeTube installed to import your subscriptions.
+Go to the settings page of the FreeTube app. Under "Subscription Settings", set your subscriptions export type to "FreeTube" and click on "Export Susbcriptions".
+
+Once you have transferred this file to your new machine, you can import this file into FreeTube by going to `Settings->Data Settings->Import Subscriptions->Import FreeTube (.db)`
