@@ -2,8 +2,6 @@ FreeTube has the ability to import your subscriptions from a variety of services
 
 ## From YouTube
 
-**NOTE:  These instructions will not work on the current v0.9.2 release! YouTube has recently updated their exports which requires a new FreeTube release before it will support this new format. The nightly builds already have this functionality and will need to be downloaded instead of the live release in order for you to currently import your subscriptions. Check the information over on the main [README](https://github.com/FreeTubeApp/FreeTube#automated-builds-nightly--weekly) on how to download a nightly build.**
-
 1. Login to your YouTube account
 2. Click on your profile picture in the top right corner of the web page
 3. Click on "Your data in YouTube" in the displayed drop down
