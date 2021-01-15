@@ -1,8 +1,12 @@
-Those in the FreeTube community are invited to come and join our Matrix channel.  [Matrix](https://matrix.org/blog/home/) is an open source protocol meant for secure and decentralized communication.  Matrix is similar in function to an IRC chat room but includes features like end-to-end encryption.  Email and phone numbers are optional during registration as well.
+Those in the FreeTube community are invited to come and join our Matrix chatroom.
 
-[Element](https://element.io/) is the most popular and well known chat client that uses the Matrix protocol, but there are [several other](https://matrix.org/docs/projects/try-matrix-now.html) clients that are available. Element is also available on [F-Droid](https://f-droid.org/packages/im.vector.alpha/).
+[Matrix](https://matrix.org/) is an open protocol for secure and decentralized communication. Matrix is similar to an IRC chatroom but also includes features like avatars, images, and end-to-end encryption. Email is optional when registering.
 
-[Click here](https://matrix.to/#/+freetube:matrix.org) to go to our chat room or you can find us at #freetube:matrix.org
+In the same way as there are several different web browsers that can access the web, there are also [several different applications](https://matrix.org/clients/) that can access Matrix.
+
+The official application is Element, which runs on pretty much all computers, phones, and web browsers. You can download Element either [from its website](https://element.io/), [or on F-Droid](https://f-droid.org/en/packages/im.vector.app/), or possibly also `element-desktop` from your system's package manager.
+
+Once you have an account, you can [join the chatroom here.](https://matrix.to/#/#freetube:matrix.org?via=matrix.org&via=privacytools.io&via=tchncs.de)
 
 ## Notes
 
@@ -15,7 +19,7 @@ Those in the FreeTube community are invited to come and join our Matrix channel.
 
 * I can change and edit these rules as I need to.
 * English only please.  It is harder to communicate with others when a language barrier is in effect.
-* Please keep the discussion FreeTube / privacy related.  Any discussions that would typically be in the /r/privacy subreddit or related subreddits is perfectly fine.
+* Please keep the discussion related to FreeTube. General privacy discussion is also okay, but if it starts to become a heated debate, consider continuing the debate in a different chatroom for the sake of the other users.
 * Do not ask for anyone's personal information.  This is a privacy focused community and we should respect each other's privacy.
-* Please act appropriate. I'd rather not write out a large list of do's and don'ts.  You should know what that includes at this point.
+* Please act appropriately. I'd rather not write out a large list of do's and don'ts. You should know what that includes. If another user asks you to stop doing something, you should stop.
 * If you are ever unsure of something, feel free to PM me or a moderator.
