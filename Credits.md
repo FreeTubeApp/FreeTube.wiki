@@ -5,7 +5,11 @@ Owner / Lead Developer: [PrestonN](https://github.com/PrestonN)
 
 Co-Developer: [GilgusMaximus](https://github.com/GilgusMaximus)
 
-Icon Design: [jbeguna04](https://github.com/jbeguna04)
+Logo Design: [jbeguna04](https://github.com/jbeguna04)
+
+Linux / Windows Icon Design: [varlesh](https://github.com/varlesh) / [Papirus Development Team](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
+
+Mac Icon: [creepertron95](https://github.com/creepertron95)
 
 Invidious API: [omarroth](https://github.com/omarroth)
 
