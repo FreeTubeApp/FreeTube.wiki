@@ -1,7 +1,3 @@
-<p align="center">
- <img src="https://freetubeapp.io/images/logoColor.png" width=500 align="center">
-</p>
+# Deprecated
 
-## [Please see the new wiki here](https://docs.freetubeapp.io/)
-
-Email: FreeTubeApp@protonmail.com
+This Wiki has been deprecated. You can find our documentation website over [here](https://docs.freetubeapp.io/).
